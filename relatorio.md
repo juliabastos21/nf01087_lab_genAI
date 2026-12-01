@@ -3,6 +3,7 @@
 Ferramenta usada: Google Gemini
 Data: 01/12/26
 Versão gratuita
+Link: https://share.gemini.google/OLBMKClllNPa
 
 ## Parte 2
 1. "explique estrutura de dados"
