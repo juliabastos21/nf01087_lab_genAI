@@ -32,7 +32,7 @@ for i in range(10):
 print(f"\nVocê digitou {pares_contador} números pares.")
 ```
 
-Explicação: com o range ele cria um loop pra ler os 10 numeros. Com numeros.append(num) ele adiciona esses numeros a lista, e depois no if verifica se é par ou não, se for adiciona no pares_contador
+Explicação: com o range ele cria um loop pra ler os 10 numeros. Com numeros.append(num) ele adiciona esses numeros a lista, e depois no if verifica se é par ou não, se for adiciona no pares_contador. Por ultimo mostra os pares com o print.
 
 Prompt modificado:
 ```
@@ -68,5 +68,5 @@ int main() {
 }
 ```
 
-No primeiro prompt ele gerou um código em python, logo um código mais curto. Quando ele fez em C ele ficou maior, tanto pela linguagem quanto pelos comentários que eu pedi. O gemini foi fiel ao comando e eu entendi ambos os codigo. Não verifiquei se eles estavam corretos
+No primeiro prompt ele gerou um código em python, logo um código mais curto. Quando ele fez em C ele ficou maior, tanto pela linguagem quanto pelos comentários que eu pedi. O gemini foi fiel ao comando e eu entendi ambos os codigo. Verifiquei usando o VS code.
 
